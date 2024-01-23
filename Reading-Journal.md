@@ -26,5 +26,7 @@
 
 ### general bullet points:
 * "Security is no longer just about protecting a physical device, it has now expanded to ensure confidentiality, integrity, authenticity, and availability."
-
 * using ARPnet, hackers shared tips on bulletin boards
+* fiction glamorizes hacking
+* 19080s-rise of home computers and TCP/IP protocol connects devices
+* * "Mini computers, Personal Computers (PCs), Client Server architecture and Transmission Control (TCP), and Internet Protocol (IP) revolutionized computer communication."
