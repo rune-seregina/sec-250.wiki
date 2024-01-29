@@ -29,4 +29,74 @@
 * using ARPnet, hackers shared tips on bulletin boards
 * fiction glamorizes hacking
 * 19080s-rise of home computers and TCP/IP protocol connects devices
-* * "Mini computers, Personal Computers (PCs), Client Server architecture and Transmission Control (TCP), and Internet Protocol (IP) revolutionized computer communication."
+> * "Mini computers, Personal Computers (PCs), Client Server architecture and Transmission Control (TCP), and Internet Protocol (IP) revolutionized computer communication."
+
+## Chapter 3:key concepts & principles
+* external threats:
+> * physical threats
+> * socio-economic threats
+> * network security threats
+> * communication threats
+> * human threats (eg. hackers)
+> * software threats
+> * legal threats
+
+* internal threats
+> * weak security policies
+> > * un or improperly classified information
+> > * undefined or implemented authentication and authorization
+> > * unclearly defined roles & responsibilities (for accountability)
+> * weak administration
+> > * weak passwords
+> > * improper configuration
+> > * unrestricted access
+> > * unrestricted web surfing/downloads
+> > * accidental data deletion (no backups, etc)
+> * lack of user security awareness
+> > * not following guidelines
+> > * divulging id/password(s)
+> > * social engineering attacks
+> > * downloading malicious software
+> > * improper handling of email/communications
+> > * incorrect data input 
+> > * ignoring security errors
+
+* layers of information security (from outer to inner)
+> * physical
+> > * biometrics
+> > * location
+> > * secure wiring
+> > * proper visitor control
+> * access control
+> > * per organizations control policy
+> > * appropriate configuration and handling
+> * application
+> > * security testing and configuring
+> * network
+> > * network device configuration
+> > * firewalls IDS/IPS
+> * host/platform
+> > * hardening of servers;
+> > * anti-virus
+> > * strong passwords
+> > * security patches of OS
+> > * maintain drivers
+> > * maintenance of facilities and utilities 
+
+* defense in depth
+> * layered approach to security
+> * monitors current activities
+> * alerts imminent threats
+
+* pillars of security
+> * people
+> * policies/processes
+> * technology
+
+
+
+### general bullet points:
+* 80% of security threats come from insiders
+
+
+
