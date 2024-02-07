@@ -12,3 +12,15 @@ Some of typical commands are:
  More: print out the contents of a file
  Find: find a text string in files
  cd: change directory (.. is one directory level up, and ../.. is 2 directory levels up)
+
+![image](https://github.com/rune-seregina/sec-250/assets/143445394/0dbbf2d5-eb47-45b6-8004-6216833a3f8a)
+![image](https://github.com/rune-seregina/sec-250/assets/143445394/6d39b0b7-b4c5-4caa-9e96-5bc6d2991e5d)
+![image](https://github.com/rune-seregina/sec-250/assets/143445394/cd52a326-89ff-44dd-b8cd-6e47873ca28c)
+![image](https://github.com/rune-seregina/sec-250/assets/143445394/f5feca71-949a-45d1-b2b8-f32bc1eac9d3)
+![image](https://github.com/rune-seregina/sec-250/assets/143445394/011a8322-3ea2-4f8c-9427-befbe5741281)
+![image](https://github.com/rune-seregina/sec-250/assets/143445394/95dd1b01-33a8-4dd8-baac-5b21c9c96611)
+![image](https://github.com/rune-seregina/sec-250/assets/143445394/2958cba7-8b91-4c2d-ab3a-4ca9db904e3f)
+
+
+
+
