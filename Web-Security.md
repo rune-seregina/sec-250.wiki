@@ -20,6 +20,8 @@ Some of typical commands are:
 ![image](https://github.com/rune-seregina/sec-250/assets/143445394/011a8322-3ea2-4f8c-9427-befbe5741281)
 ![image](https://github.com/rune-seregina/sec-250/assets/143445394/95dd1b01-33a8-4dd8-baac-5b21c9c96611)
 ![image](https://github.com/rune-seregina/sec-250/assets/143445394/2958cba7-8b91-4c2d-ab3a-4ca9db904e3f)
+![image](https://github.com/rune-seregina/sec-250/assets/143445394/51857f33-e2a6-4e7e-b784-d2d7a1f1c870)
+
 
 
 
