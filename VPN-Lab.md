@@ -1,3 +1,19 @@
+### LAB NOTES
+* Open VPN: https://openvpn.net/community-downloads/
+* Server generates key: Windows > Generate a static OpenVPN Key > Run as Administrator
+* "key.txt" in server and client C:\Program Files\OpenVPN\config
+* "server.ovpn" or "client.ovpn" in C:\Program Files\OpenVPN\config
+* * dev tun <br></br>
+remote 192.168.1.Z <br></br>
+ifconfig 10.1.99.1 10.1.99.2
+secret C:\\Program\ Files\\OpenVPN\\config\\key.txt <br></br>
+--float <br></br>
+* * dev tun  <br></br>
+remote 192.168.1.Z  <br></br>
+ifconfig 10.1.99.2 10.1.99.1  <br></br>
+secret C:\\Program\ Files\\OpenVPN\\config\\key.txt  <br></br>
+--float
+* openVPN icon on taskbar (or open OpenVPN GUI) > connect
 ### Snips of both Server & Client renamed TAP-Windows Adapters.
 ![image](https://github.com/rune-Seregina/sec-250/assets/143445394/2127b632-bf72-4b6f-b384-297e800c3e06) <br></br>
 ![image](https://github.com/rune-Seregina/sec-250/assets/143445394/e97d3d49-9d37-4b38-a2c0-49a718b25d03)
