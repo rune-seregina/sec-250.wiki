@@ -6,3 +6,5 @@
 ![image](https://github.com/rune-seregina/sec-250/assets/143445394/580266ba-348a-4141-84ca-81a0e84fd56f)
 ![image](https://github.com/rune-seregina/sec-250/assets/143445394/983d7163-518c-475e-bded-a94e079c3888)
 ![image](https://github.com/rune-seregina/sec-250/assets/143445394/bc03df70-0792-44f7-9211-6c7a85c7211a)
+![image](https://github.com/rune-seregina/sec-250/assets/143445394/aa144544-7373-4fb1-b067-c04023f438d9)
+
