@@ -16,5 +16,9 @@
 ### Snip the modified Site Bindings with the new port.
 ![image](https://github.com/rune-Seregina/sec-250/assets/143445394/5692a4ac-2638-4cf0-b278-4c9a09a440b6)
 
+### Snip a successfully working website using the new port on Kali VM.
 ![image](https://github.com/rune-seregina/sec-250/assets/143445394/50f8b0f8-b096-4ec8-aa59-45b1c0d386bb)
+
+### 
+![image](https://github.com/rune-seregina/sec-250/assets/143445394/64ff653a-b670-416f-8299-fd1560304120)
 
