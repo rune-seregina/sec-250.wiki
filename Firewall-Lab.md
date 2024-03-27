@@ -8,10 +8,13 @@
 ![image](https://github.com/rune-Seregina/sec-250/assets/143445394/aa144544-7373-4fb1-b067-c04023f438d9)
 
 ### Snip the services running. It should show port 8082 open.
-![image](https://github.com/rune-seregina/sec-250/assets/143445394/ba82ed95-6209-47de-b35f-fa9fdbc8870d)
+![image](https://github.com/rune-Seregina/sec-250/assets/143445394/ba82ed95-6209-47de-b35f-fa9fdbc8870d)
 
 ### Snip the new block firewall rule.
 ![image](https://github.com/rune-Seregina/sec-250/assets/143445394/4dab6f83-1881-4350-b822-79dbd1961d03)
 
 ### Snip the modified Site Bindings with the new port.
-![image](https://github.com/rune-seregina/sec-250/assets/143445394/5692a4ac-2638-4cf0-b278-4c9a09a440b6)
+![image](https://github.com/rune-Seregina/sec-250/assets/143445394/5692a4ac-2638-4cf0-b278-4c9a09a440b6)
+
+![image](https://github.com/rune-seregina/sec-250/assets/143445394/50f8b0f8-b096-4ec8-aa59-45b1c0d386bb)
+
